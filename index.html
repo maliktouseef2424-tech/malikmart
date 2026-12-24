@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MalikMart - Online Shopping</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial;background:#f4f5f7;color:#222}
+header{background:#172554;color:white;padding:20px;text-align:center}
+header h1{margin:0;color:#facc15}
+nav{background:#1e3a8a;padding:14px;text-align:center}
+nav a{color:white;text-decoration:none;margin:10px}
+.hero{text-align:center;padding:45px 15px;background:#dbeafe}
+.hero h2{font-size:30px;color:#172554}
+button{background:#facc15;border:0;padding:12px 20px;border-radius:6px;font-weight:bold}
+.products{padding:20px;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:15px}
+.card{background:white;padding:18px;border-radius:10px;box-shadow:0 2px 8px #ddd}
+.card h3{color:#1e3a8a}
+.price{color:green;font-weight:bold}
+footer{background:#172554;color:white;text-align:center;padding:20px;margin-top:30px}
+</style>
+</head>
+<body>
+<header>
+<h1>MalikMart</h1>
+<p>Your World, Your Shopping!</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#products">Products</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+<h2>Welcome to MalikMart</h2>
+<p>Discover amazing products at great prices.</p>
+<button onclick="document.getElementById('products').scrollIntoView()">Shop Now</button>
+</section>
+
+<section class="products" id="products">
+<h2>Our Products</h2>
+<div class="grid">
+<div class="card">
+<h3>Smartphones</h3>
+<p>Latest mobile phones</p>
+<p class="price">Explore Now</p>
+</div>
+<div class="card">
+<h3>Fashion</h3>
+<p>Trendy clothes and styles</p>
+<p class="price">Explore Now</p>
+</div>
+<div class="card">
+<h3>Electronics</h3>
+<p>Modern electronic gadgets</p>
+<p class="price">Explore Now</p>
+</div>
+<div class="card">
+<h3>Accessories</h3>
+<p>Useful daily accessories</p>
+<p class="price">Explore Now</p>
+</div>
+</div>
+</section>
+
+<footer id="contact">
+<h3>MalikMart</h3>
+<p>Thank you for shopping with us!</p>
+<p>© 2026 MalikMart. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
